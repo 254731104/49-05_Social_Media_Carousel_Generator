@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://carousel-generator-tool.com/sitemap.xml
+Sitemap: https://social-media-carousel-generator.pages.dev/sitemap.xml
