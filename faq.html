@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<script data-cp-theme>(function(){try{var t=localStorage.getItem('theme');if(t==='light')document.documentElement.classList.remove('dark');else document.documentElement.classList.add('dark');}catch(e){}})();</script>
+    <title>FAQ - Frequently Asked Questions | CarouselPro</title>
+    <meta name="description" content="Find answers to common questions about CarouselPro, the AI-powered social media carousel generator. Learn about features, pricing, platforms, and more.">
+    <link rel="canonical" href="https://carousel-generator-tool.com/faq.html">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: { extend: { colors: { primary: '#6366f1', secondary: '#8b5cf6', accent: '#ec4899', dark: { 900: '#0f172a', 800: '#1e293b', 700: '#334155', 600: '#475569' } } }, animation: { 'gradient': 'gradient 8s linear infinite' }, keyframes: { gradient: { '0%, 100%': { backgroundPosition: '0% 50%' }, '50%': { backgroundPosition: '100% 50%' } } } }
+        }
+    </script>
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+    <style>
+        .gradient-bg { background: linear-gradient(135deg, #6366f1, #8b5cf6, #ec4899); background-size: 200% 200%; animation: gradient 8s linear infinite; }
+        .glass { backdrop-filter: blur(16px); background: rgba(30, 41, 59, 0.7); border: 1px solid rgba(99, 102, 241, 0.2); }
+        .glass-light { backdrop-filter: blur(8px); background: rgba(51, 65, 85, 0.5); border: 1px solid rgba(99, 102, 241, 0.15); }
+        .text-gradient { background: linear-gradient(135deg, #6366f1, #8b5cf6, #ec4899); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+        .ad-placeholder { background: repeating-linear-gradient(45deg, rgba(30,41,59,0.3), rgba(30,41,59,0.3) 10px, rgba(51,65,85,0.3) 10px, rgba(51,65,85,0.3) 20px); border: 2px dashed rgba(99,102,241,0.3); }
+        .accordion-content { max-height: 0; overflow: hidden; transition: max-height 0.3s ease-out; }
+        .accordion-content.active { max-height: 500px; }
+        .accordion-icon { transition: transform 0.3s ease; }
+        .accordion-item.active .accordion-icon { transform: rotate(180deg); }
+    </style>
+</head>
+<body class="bg-dark-900 text-gray-100 min-h-screen font-sans">
+    <nav class="fixed top-0 w-full z-50 glass">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <a href="index.html" class="flex items-center space-x-2"><div class="w-10 h-10 gradient-bg rounded-lg flex items-center justify-center"><i data-lucide="layout-grid" class="w-6 h-6 text-white"></i></div><span class="text-xl font-bold text-gradient">CarouselPro</span></a>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="index.html" class="hover:text-primary transition-colors">Home</a>
+                    <a href="index.html#features" class="hover:text-primary transition-colors">Features</a>
+                    <a href="blog/index.html" class="hover:text-primary transition-colors">Blog</a>
+                    <a href="about.html" class="hover:text-primary transition-colors">About</a>
+                    <a href="contact.html" class="hover:text-primary transition-colors">Contact</a>
+                    <a href="faq.html" class="text-primary">FAQ</a>
+                    <button onclick="toggleTheme()" class="p-2 hover:bg-dark-700 rounded-lg transition-colors"><i data-lucide="sun" class="w-5 h-5 hidden dark:block"></i><i data-lucide="moon" class="w-5 h-5 block dark:hidden"></i></button>
+                </div>
+                <button onclick="toggleMobileMenu()" class="md:hidden p-2 hover:bg-dark-700 rounded-lg"><i data-lucide="menu" class="w-6 h-6" id="menu-icon"></i></button>
+            </div>
+        </div>
+        <div id="mobile-menu" class="hidden md:hidden glass-light border-t border-dark-600">
+            <div class="px-4 pt-2 pb-4 space-y-2">
+                <a href="index.html" class="block py-2 hover:text-primary transition-colors">Home</a>
+                <a href="index.html#features" class="block py-2 hover:text-primary transition-colors">Features</a>
+                <a href="blog/index.html" class="block py-2 hover:text-primary transition-colors">Blog</a>
+                <a href="faq.html" class="block py-2 text-primary">FAQ</a>
+                <a href="contact.html" class="block py-2 hover:text-primary transition-colors">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <section class="pt-32 pb-12 px-4">
+        <div class="max-w-4xl mx-auto text-center">
+            <h1 class="text-4xl sm:text-5xl font-bold mb-4"><span class="text-gradient">Frequently Asked Questions</span></h1>
+            <p class="text-gray-400 text-lg">Everything you need to know about CarouselPro</p>
+        </div>
+    </section>
+
+    <!-- Search Bar -->
+    <section class="pb-8 px-4">
+        <div class="max-w-2xl mx-auto">
+            <div class="relative">
+                <i data-lucide="search" class="w-5 h-5 absolute left-4 top-1/2 -translate-y-1/2 text-gray-400"></i>
+                <input type="text" id="faq-search" oninput="filterFAQs()" placeholder="Search questions..." class="w-full pl-12 pr-4 py-3 rounded-xl bg-dark-800 border border-dark-600 focus:border-primary focus:outline-none text-gray-100">
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Categories -->
+    <section class="py-12 px-4">
+        <div class="max-w-4xl mx-auto space-y-8">
+            <!-- Getting Started -->
+            <div>
+                <h2 class="text-2xl font-semibold mb-4 flex items-center space-x-2"><i data-lucide="rocket" class="w-6 h-6 text-primary"></i><span>Getting Started</span></h2>
+                <div class="space-y-3" data-category="getting-started">
+                    <div class="accordion-item glass-light rounded-xl overflow-hidden faq-item">
+                        <button onclick="toggleAccordion(this)" class="w-full flex items-center justify-between p-5 text-left hover:bg-dark-700/50 transition-colors"><span class="font-medium pr-4">What is CarouselPro?</span><i data-lucide="chevron-down" class="w-5 h-5 accordion-icon flex-shrink-0"></i></button>
+                        <div class="accordion-content"><div class="px-5 pb-5 text-gray-400">CarouselPro is a free online tool that helps you create stunning social media carousels for Instagram, LinkedIn, Twitter, Facebook, and other platforms. Simply describe your topic, choose a template, customize colors and content, and download your carousel ready to post.</div></div>
+                    </div>
+                    <div class="accordion-item glass-light rounded-xl overflow-hidden faq-item">
+                        <button onclick="toggleAccordion(this)" class="w-full flex items-center justify-between p-5 text-left hover:bg-dark-700/50 transition-colors"><span class="font-medium pr-4">Is CarouselPro free to use?</span><i data-lucide="chevron-down" class="w-5 h-5 accordion-icon flex-shrink-0"></i></button>
+                        <div class="accordion-content"><div class="px-5 pb-5 text-gray-400">Yes! CarouselPro offers a generous free tier with access to all core features including unlimited carousel creation, basic templates, and HD exports. Premium templates and advanced AI features are available with our Pro plan.</div></div>
+                    </div>
+                    <div class="accordion-item glass-light rounded-xl overflow-hidden faq-item">
+                        <button onclick="toggleAccordion(this)" class="w-full flex items-center justify-between p-5 text-left hover:bg-dark-700/50 transition-colors"><span class="font-medium pr-4">Do I need to sign up?</span><i data-lucide="chevron-down" class="w-5 h-5 accordion-icon flex-shrink-0"></i></button>
+                        <div class="accordion-content"><div class="px-5 pb-5 text-gray-400">No account required for basic use. You can start creating carousels immediately without signing up. Sign up is optional and provides features like saving your designs and accessing cloud storage.</div></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Features -->
+            <div>
+                <h2 class="text-2xl font-semibold mb-4 flex items-center space-x-2"><i data-lucide="sparkles" class="w-6 h-6 text-primary"></i><span>Features & Capabilities</span></h2>
+                <div class="space-y-3" data-category="features">
+                    <div class="accordion-item glass-light rounded-xl overflow-hidden faq-item">
+                        <button onclick="toggleAccordion(this)" class="w-full flex items-center justify-between p-5 text-left hover:bg-dark-700/50 transition-colors"><span class="font-medium pr-4">How many slides can I add?</span><i data-lucide="chevron-down" class="w-5 h-5 accordion-icon flex-shrink-0"></i></button>
+                        <div class="accordion-content"><div class="px-5 pb-5 text-gray-400">You can add between 3 and 50 slides per carousel. Instagram and LinkedIn support up to 10 slides, Twitter/X supports 4 images per tweet, and other platforms have their own limits which we automatically enforce.</div></div>
+                    </div>
+                    <div class="accordion-item glass-light rounded-xl overflow-hidden faq-item">
+                        <button onclick="toggleAccordion(this)" class="w-full flex items-center justify-between p-5 text-left hover:bg-dark-700/50 transition-colors"><span class="font-medium pr-4">Does the AI generate content for my carousel?</span><i data-lucide="chevron-down" class="w-5 h-5 accordion-icon flex-shrink-0"></i></button>
+                        <div class="accordion-content"><div class="px-5 pb-5 text-gray-400">Yes! Simply describe your topic (e.g., "5 tips for better productivity") and our AI will generate engaging headlines, body text, and calls-to-action for each slide. You can then edit everything to make it perfect.</div></div>
+                    </div>
+                    <div class="accordion-item glass-light rounded-xl overflow-hidden faq-item">
+                        <button onclick="toggleAccordion(this)" class="w-full flex items-center justify-between p-5 text-left hover:bg-dark-700/50 transition-colors"><span class="font-medium pr-4">What file formats are available for download?</span><i data-lucide="chevron-down" class="w-5 h-5 accordion-icon flex-shrink-0"></i></button>
+                        <div class="accordion-content"><div class="px-5 pb-5 text-gray-400">We support PNG and JPG downloads for individual slides, as well as combined multi-page PDFs. Pro users get access to SVG exports for scalable graphics.</div></div>
+                    </div>
+                    <div class="accordion-item glass-light rounded-xl overflow-hidden faq-item">
+                        <button onclick="toggleAccordion(this)" class="w-full flex items-center justify-between p-5 text-left hover:bg-dark-700/50 transition-colors"><span class="font-medium pr-4">Can I upload my own images?</span><i data-lucide="chevron-down" class="w-5 h-5 accordion-icon flex-shrink-0"></i></button>
+                        <div class="accordion-content"><div class="px-5 pb-5 text-gray-400">Absolutely. You can upload your own photos, logos, and graphics to use in your carousels. We support JPG, PNG, WebP, and SVG image formats.</div></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Platforms -->
+            <div>
+                <h2 class="text-2xl font-semibold mb-4 flex items-center space-x-2"><i data-lucide="share-2" class="w-6 h-6 text-primary"></i><span>Platform Compatibility</span></h2>
+                <div class="space-y-3" data-category="platforms">
+                    <div class="accordion-item glass-light rounded-xl overflow-hidden faq-item">
+                        <button onclick="toggleAccordion(this)" class="w-full flex items-center justify-between p-5 text-left hover:bg-dark-700/50 transition-colors"><span class="font-medium pr-4">Which platforms do you support?</span><i data-lucide="chevron-down" class="w-5 h-5 accordion-icon flex-shrink-0"></i></button>
+                        <div class="accordion-content"><div class="px-5 pb-5 text-gray-400">We currently support Instagram (post & story), LinkedIn, Twitter/X, Facebook, TikTok (cover images), Pinterest, and YouTube thumbnails. Each carousel is optimized for the platform's recommended dimensions.</div></div>
+                    </div>
+                    <div class="accordion-item glass-light rounded-xl overflow-hidden faq-item">
+                        <button onclick="toggleAccordion(this)" class="w-full flex items-center justify-between p-5 text-left hover:bg-dark-700/50 transition-colors"><span class="font-medium pr-4">Are carousels optimized for each platform?</span><i data-lucide="chevron-down" class="w-5 h-5 accordion-icon flex-shrink-0"></i></button>
+                        <div class="accordion-content"><div class="px-5 pb-5 text-gray-400">Yes, each platform has optimal dimensions that maximize engagement. Instagram works best at 1080x1080px, LinkedIn at 1200x627px, and Twitter/X at 1200x675px. We automatically apply the correct sizing when you select a platform.</div></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Business -->
+            <div>
+                <h2 class="text-2xl font-semibold mb-4 flex items-center space-x-2"><i data-lucide="briefcase" class="w-6 h-6 text-primary"></i><span>Business & Licensing</span></h2>
+                <div class="space-y-3" data-category="business">
+                    <div class="accordion-item glass-light rounded-xl overflow-hidden faq-item">
+                        <button onclick="toggleAccordion(this)" class="w-full flex items-center justify-between p-5 text-left hover:bg-dark-700/50 transition-colors"><span class="font-medium pr-4">Can I use carousels commercially?</span><i data-lucide="chevron-down" class="w-5 h-5 accordion-icon flex-shrink-0"></i></button>
+                        <div class="accordion-content"><div class="px-5 pb-5 text-gray-400">Yes, all carousels you create are yours to use for personal or commercial purposes. You have full rights to the content you generate and can use it for client work, business marketing, or any other purpose.</div></div>
+                    </div>
+                    <div class="accordion-item glass-light rounded-xl overflow-hidden faq-item">
+                        <button onclick="toggleAccordion(this)" class="w-full flex items-center justify-between p-5 text-left hover:bg-dark-700/50 transition-colors"><span class="font-medium pr-4">Do you offer team or enterprise plans?</span><i data-lucide="chevron-down" class="w-5 h-5 accordion-icon flex-shrink-0"></i></button>
+                        <div class="accordion-content"><div class="px-5 pb-5 text-gray-400">Yes! We offer team plans with shared brand kits, collaborative workspaces, and admin controls. Contact us at support@carousel-generator-tool.com for enterprise pricing.</div></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Still Have Questions? -->
+    <section class="py-12 px-4">
+        <div class="max-w-2xl mx-auto text-center glass-light rounded-2xl p-8">
+            <i data-lucide="help-circle" class="w-12 h-12 mx-auto mb-4 text-primary"></i>
+            <h2 class="text-2xl font-semibold mb-2">Still Have Questions?</h2>
+            <p class="text-gray-400 mb-6">Our support team is here to help you with anything else.</p>
+            <a href="contact.html" class="inline-flex items-center space-x-2 gradient-bg px-6 py-3 rounded-lg font-semibold hover:opacity-90 transition-opacity"><i data-lucide="send" class="w-4 h-4"></i><span>Get in Touch</span></a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="border-t border-dark-700 py-12 px-4">
+        <div class="max-w-7xl mx-auto grid md:grid-cols-4 gap-8 mb-8">
+            <div><div class="flex items-center space-x-2 mb-4"><div class="w-8 h-8 gradient-bg rounded-lg flex items-center justify-center"><i data-lucide="layout-grid" class="w-5 h-5 text-white"></i></div><span class="text-lg font-bold text-gradient">CarouselPro</span></div><p class="text-sm text-gray-400">Create stunning social media carousels in seconds.</p></div>
+            <div><h4 class="font-semibold mb-4">Product</h4><ul class="space-y-2 text-sm text-gray-400"><li><a href="index.html" class="hover:text-primary transition-colors">Home</a></li><li><a href="index.html#features" class="hover:text-primary transition-colors">Features</a></li></ul></div>
+            <div><h4 class="font-semibold mb-4">Resources</h4><ul class="space-y-2 text-sm text-gray-400"><li><a href="blog/index.html" class="hover:text-primary transition-colors">Blog</a></li><li><a href="faq.html" class="hover:text-primary transition-colors">FAQ</a></li><li><a href="contact.html" class="hover:text-primary transition-colors">Contact</a></li></ul></div>
+            <div><h4 class="font-semibold mb-4">Legal</h4><ul class="space-y-2 text-sm text-gray-400"><li><a href="privacy.html" class="hover:text-primary transition-colors">Privacy</a></li><li><a href="terms.html" class="hover:text-primary transition-colors">Terms</a></li></ul></div>
+        </div>
+        <div class="max-w-7xl mx-auto border-t border-dark-700 pt-8 text-center text-sm text-gray-400">&copy; 2025 CarouselPro. All rights reserved.</div>
+    </footer>
+
+    <script>
+        lucide.createIcons();
+        function toggleTheme() { document.documentElement.classList.toggle('dark'); localStorage.theme = document.documentElement.classList.contains('dark') ? 'dark' : 'light'; }
+        if (localStorage.theme === 'light') document.documentElement.classList.remove('dark');
+        function toggleMobileMenu() { document.getElementById('mobile-menu').classList.toggle('hidden'); }
+        function toggleAccordion(button) { const item = button.parentElement; const content = button.nextElementSibling; const isActive = item.classList.contains('active'); document.querySelectorAll('.accordion-item').forEach(el => { el.classList.remove('active'); el.querySelector('.accordion-content').classList.remove('active'); }); if (!isActive) { item.classList.add('active'); content.classList.add('active'); } }
+        function filterFAQs() { const q = document.getElementById('faq-search').value.toLowerCase(); document.querySelectorAll('.faq-item').forEach(item => { const text = item.textContent.toLowerCase(); item.style.display = text.includes(q) ? '' : 'none'; }); }
+    </script>
+</body>
+</html>

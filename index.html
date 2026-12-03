@@ -1,0 +1,922 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4777085562103932" crossorigin="anonymous"></script>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<script data-cp-theme>(function(){try{var t=localStorage.getItem('theme');if(t==='light')document.documentElement.classList.remove('dark');else document.documentElement.classList.add('dark');}catch(e){}})();</script>
+    <title>Free Social Media Carousel Generator - PDF &amp; PNG Maker</title>
+    <meta name="description" content="Turn a topic into platform-ready carousel slides for LinkedIn, Instagram, Twitter and Facebook. Customize colors, preview slides, export PNG or PDF. Free.">
+    <meta name="keywords" content="carousel generator, social media carousel, Instagram carousel, LinkedIn carousel, carousel maker">
+    
+    <!-- Open Graph -->
+    <meta property="og:title" content="Social Media Carousel Generator">
+    <meta property="og:description" content="Create stunning social media carousels in seconds with AI-powered templates.">
+    <meta property="og:type" content="website">
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#6366f1',
+                        secondary: '#8b5cf6',
+                        accent: '#ec4899',
+                        dark: {
+                            900: '#0f172a',
+                            800: '#1e293b',
+                            700: '#334155',
+                            600: '#475569',
+                        }
+                    },
+                    animation: {
+                        'gradient': 'gradient 8s linear infinite',
+                        'float': 'float 6s ease-in-out infinite',
+                    },
+                    keyframes: {
+                        gradient: {
+                            '0%, 100%': { backgroundPosition: '0% 50%' },
+                            '50%': { backgroundPosition: '100% 50%' },
+                        },
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0px)' },
+                            '50%': { transform: 'translateY(-20px)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <!-- Lucide Icons CDN -->
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+    
+    <style>
+        .gradient-bg {
+            background: linear-gradient(135deg, #6366f1, #8b5cf6, #ec4899);
+            background-size: 200% 200%;
+            animation: gradient 8s linear infinite;
+        }
+        .glass {
+            backdrop-filter: blur(16px);
+            background: rgba(30, 41, 59, 0.7);
+            border: 1px solid rgba(99, 102, 241, 0.2);
+        }
+        .glass-light {
+            backdrop-filter: blur(8px);
+            background: rgba(51, 65, 85, 0.5);
+            border: 1px solid rgba(99, 102, 241, 0.15);
+        }
+        .text-gradient {
+            background: linear-gradient(135deg, #6366f1, #8b5cf6, #ec4899);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        .scrollbar-hide::-webkit-scrollbar { display: none; }
+        .scrollbar-hide { -ms-overflow-style: none; scrollbar-width: none; }
+        
+        /* Ad placeholder */
+        .ad-placeholder {
+            background: repeating-linear-gradient(
+                45deg,
+                rgba(30, 41, 59, 0.3),
+                rgba(30, 41, 59, 0.3) 10px,
+                rgba(51, 65, 85, 0.3) 10px,
+                rgba(51, 65, 85, 0.3) 20px
+            );
+            border: 2px dashed rgba(99, 102, 241, 0.3);
+        }
+        
+        /* Smooth accordion */
+        .accordion-content {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease-out;
+        }
+        .accordion-content.active {
+            max-height: 500px;
+        }
+        .accordion-icon {
+            transition: transform 0.3s ease;
+        }
+        .accordion-item.active .accordion-icon {
+            transform: rotate(180deg);
+        }
+    </style>
+
+
+  <link rel="canonical" href="https://carousel-generator-tool.com/">
+  <meta property="og:url" content="https://carousel-generator-tool.com/">
+  <!-- Schema.org Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {"@type":"SoftwareApplication","name":"Social Media Carousel Generator","description":"Free browser-based tool that turns a topic or article into platform-ready carousel slides with brand colors and PNG/PDF export.","url":"https://carousel-generator-tool.com/","applicationCategory":"DesignApplication","operatingSystem":"Any modern web browser","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}},
+      {"@type":"FAQPage","mainEntity":[
+        {"@type":"Question","name":"Is the carousel generator free?","acceptedAnswer":{"@type":"Answer","text":"Yes. It is free, needs no registration, and runs in your browser."}},
+        {"@type":"Question","name":"Which platforms are supported?","acceptedAnswer":{"@type":"Answer","text":"LinkedIn, Instagram, Twitter/X and Facebook, each with a platform-specific slide ratio."}},
+        {"@type":"Question","name":"Can I export a PDF?","acceptedAnswer":{"@type":"Answer","text":"Yes. Export the current slide as PNG or combine all slides into one PDF."}}
+      ]}
+    ]
+  }
+  </script></head>
+<body class="bg-dark-900 text-gray-100 min-h-screen font-sans">
+    
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full z-50 glass">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <!-- Logo -->
+                <div class="flex items-center space-x-2">
+                    <div class="w-10 h-10 gradient-bg rounded-lg flex items-center justify-center">
+                        <i data-lucide="layout-grid" class="w-6 h-6 text-white"></i>
+                    </div>
+                    <span class="text-xl font-bold text-gradient">CarouselPro</span>
+                </div>
+                
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#features" class="hover:text-primary transition-colors">Features</a>
+                    <a href="#templates" class="hover:text-primary transition-colors">Templates</a>
+                    <a href="blog/index.html" class="hover:text-primary transition-colors">Blog</a>
+                    <button onclick="toggleTheme()" class="p-2 hover:bg-dark-700 rounded-lg transition-colors">
+                        <i data-lucide="sun" class="w-5 h-5 hidden dark:block"></i>
+                        <i data-lucide="moon" class="w-5 h-5 block dark:hidden"></i>
+                    </button>
+                    <a href="https://carousel-generator-tool.com" target="_blank" rel="noopener noreferrer" class="gradient-bg px-6 py-2 rounded-full font-medium hover:opacity-90 transition-opacity">
+                        Get Started Free
+                    </a>
+                </div>
+                
+                <!-- Mobile Menu Button -->
+                <button onclick="toggleMobileMenu()" class="md:hidden p-2 hover:bg-dark-700 rounded-lg">
+                    <i data-lucide="menu" class="w-6 h-6" id="menu-icon"></i>
+                </button>
+            </div>
+        </div>
+        
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden glass-light border-t border-dark-600">
+            <div class="px-4 pt-2 pb-4 space-y-2">
+                <a href="#features" class="block py-2 hover:text-primary transition-colors">Features</a>
+                <a href="#templates" class="block py-2 hover:text-primary transition-colors">Templates</a>
+                <a href="blog/index.html" class="block py-2 hover:text-primary transition-colors">Blog</a>
+                <div class="flex items-center justify-between py-2">
+                    <span>Theme</span>
+                    <button onclick="toggleTheme()" class="p-2 hover:bg-dark-700 rounded-lg">
+                        <i data-lucide="sun" class="w-5 h-5 hidden dark:block"></i>
+                        <i data-lucide="moon" class="w-5 h-5 block dark:hidden"></i>
+                    </button>
+                </div>
+                <a href="https://carousel-generator-tool.com" target="_blank" rel="noopener noreferrer" class="block gradient-bg px-6 py-2 rounded-full font-medium text-center">
+                    Get Started Free
+                </a>
+            </div>
+        </div>
+    </nav>
+    
+    <!-- Hero Section -->
+    <section class="pt-32 pb-20 px-4">
+        <div class="max-w-7xl mx-auto text-center">
+            <div class="inline-flex items-center space-x-2 glass-light px-4 py-2 rounded-full mb-8">
+                <i data-lucide="sparkles" class="w-4 h-4 text-accent"></i>
+                <span class="text-sm">AI-Powered Carousel Generator</span>
+            </div>
+            
+            <h1 class="text-4xl sm:text-5xl lg:text-7xl font-bold mb-6 leading-tight">
+                <span class="text-gradient">Social Media Carousel Generator</span><br>
+                for LinkedIn, Instagram &amp; X
+            </h1>
+            
+            <p class="text-lg sm:text-xl text-gray-400 max-w-2xl mx-auto mb-10">
+                Design professional carousels for Instagram, LinkedIn, Twitter & more. 
+                No design skills needed. Choose from 100+ templates and export in high quality.
+            </p>
+            
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-4 mb-16">
+                <a href="#generator" class="w-full sm:w-auto gradient-bg px-8 py-4 rounded-full font-semibold text-lg hover:opacity-90 transition-opacity flex items-center justify-center space-x-2">
+                    <i data-lucide="wand-2" class="w-5 h-5"></i>
+                    <span>Start Creating Now</span>
+                </a>
+                <a href="#templates" class="w-full sm:w-auto glass-light px-8 py-4 rounded-full font-semibold text-lg hover:bg-dark-700 transition-colors flex items-center justify-center space-x-2">
+                    <i data-lucide="grid-3x3" class="w-5 h-5"></i>
+                    <span>Browse Templates</span>
+                </a>
+            </div>
+            
+            <!-- Stats -->
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6 max-w-3xl mx-auto">
+                <div class="glass-light rounded-xl p-4">
+                    <div class="text-2xl sm:text-3xl font-bold text-gradient">4</div>
+                    <div class="text-sm text-gray-400 mt-1">Style Templates</div>
+                </div>
+                <div class="glass-light rounded-xl p-4">
+                    <div class="text-2xl sm:text-3xl font-bold text-gradient">Free</div>
+                    <div class="text-sm text-gray-400 mt-1">No Signup</div>
+                </div>
+                <div class="glass-light rounded-xl p-4">
+                    <div class="text-2xl sm:text-3xl font-bold text-gradient">4</div>
+                    <div class="text-sm text-gray-400 mt-1">Platforms</div>
+                </div>
+                <div class="glass-light rounded-xl p-4">
+                    <div class="text-2xl sm:text-3xl font-bold text-gradient">Free</div>
+                    <div class="text-sm text-gray-400 mt-1">Forever</div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- AdSense Ad Slot - Top -->
+    <div class="max-w-7xl mx-auto px-4 mb-16">
+        <div class="ad-placeholder rounded-xl h-24 flex items-center justify-center">
+            <span class="text-gray-500 text-sm">Advertisement Space</span>
+        </div>
+    </div>
+    
+    <!-- Generator Section -->
+    <section id="generator" class="py-20 px-4">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl sm:text-4xl font-bold mb-4">How to Create Viral Carousels</h2>
+                <p class="text-gray-400 max-w-2xl mx-auto">Paste a topic or notes. Local rules split them into one clear point per slide, apply your brand style, and render a live preview.</p>
+            </div>
+            <div class="grid lg:grid-cols-2 gap-8 items-start">
+                <div class="glass rounded-2xl p-6 space-y-5">
+                    <div>
+                        <label for="carouselTopic" class="block text-sm font-medium mb-2">Topic or article text</label>
+                        <textarea id="carouselTopic" rows="6" placeholder="Paste a topic, or one point per line:&#10;Carousels stop the scroll&#10;One idea per slide keeps readers moving&#10;End with a clear next step" class="w-full rounded-xl bg-dark-900/70 border border-dark-600 p-4 text-sm focus:border-primary outline-none resize-y"></textarea>
+                        <p class="text-xs text-gray-500 mt-2">Analysis runs locally. No text is uploaded.</p>
+                    </div>
+                    <div class="grid sm:grid-cols-2 gap-4">
+                        <div>
+                            <label for="platformSelect" class="block text-sm font-medium mb-2">Platform</label>
+                            <select id="platformSelect" class="w-full rounded-xl bg-dark-900/70 border border-dark-600 p-3 text-sm">
+                                <option value="linkedin">LinkedIn (PDF, 1:1)</option>
+                                <option value="instagram">Instagram (4:5)</option>
+                                <option value="twitter">Twitter / X (16:9)</option>
+                                <option value="facebook">Facebook (1:1)</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label for="styleSelect" class="block text-sm font-medium mb-2">Template style</label>
+                            <select id="styleSelect" class="w-full rounded-xl bg-dark-900/70 border border-dark-600 p-3 text-sm">
+                                <option value="professional">Professional</option>
+                                <option value="creative">Creative</option>
+                                <option value="minimal">Minimal</option>
+                                <option value="bold">Bold</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label for="brandName" class="block text-sm font-medium mb-2">Brand name</label>
+                            <input id="brandName" type="text" placeholder="Your Brand" class="w-full rounded-xl bg-dark-900/70 border border-dark-600 p-3 text-sm">
+                        </div>
+                        <div>
+                            <label for="brandColor" class="block text-sm font-medium mb-2">Brand color</label>
+                            <input id="brandColor" type="color" value="#6366f1" class="w-full h-12 rounded-xl bg-dark-900/70 border border-dark-600 p-1">
+                        </div>
+                        <div>
+                            <label for="slideCount" class="block text-sm font-medium mb-2">Content slides</label>
+                            <select id="slideCount" class="w-full rounded-xl bg-dark-900/70 border border-dark-600 p-3 text-sm">
+                                <option value="3">3</option><option value="5" selected>5</option><option value="7">7</option><option value="8">8</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label for="logoUpload" class="block text-sm font-medium mb-2">Logo (optional)</label>
+                            <input id="logoUpload" type="file" accept="image/*" class="w-full text-xs text-gray-400">
+                        </div>
+                    </div>
+                    <button onclick="generateCarousel()" class="w-full gradient-bg px-6 py-4 rounded-xl font-semibold hover:opacity-90 transition">Generate Carousel</button>
+                    <p id="genHint" class="text-sm text-accent" role="status" hidden></p>
+                </div>
+                <div class="glass rounded-2xl p-6">
+                    <div class="flex items-center justify-between mb-4">
+                        <h3 class="font-semibold">Live Preview</h3>
+                        <span id="slideCounter" class="text-sm text-gray-400">0 / 0</span>
+                    </div>
+                    <div class="flex justify-center">
+                        <div id="slideCanvas" class="w-full max-w-md rounded-2xl overflow-hidden shadow-2xl flex items-center justify-center text-center" style="aspect-ratio:4/5;background:linear-gradient(135deg,#6366f1,#ec4899);padding:8%">
+                            <p class="text-gray-200 text-sm">Your carousel slides will appear here.</p>
+                        </div>
+                    </div>
+                    <div class="flex justify-center gap-3 mt-5">
+                        <button onclick="prevSlide()" class="glass-light px-4 py-2 rounded-lg text-sm">Previous</button>
+                        <button onclick="nextSlide()" class="glass-light px-4 py-2 rounded-lg text-sm">Next</button>
+                    </div>
+                    <div id="slideThumbs" class="flex gap-2 overflow-x-auto py-4"></div>
+                    <div class="flex flex-wrap gap-3 border-t border-dark-600 pt-5">
+                        <button onclick="downloadSlidePNG()" class="gradient-bg px-4 py-2 rounded-lg text-sm font-medium">Download PNG</button>
+                        <button onclick="downloadCarouselPDF()" class="glass-light px-4 py-2 rounded-lg text-sm">Download PDF</button>
+                        <button onclick="copyCarouselText()" class="glass-light px-4 py-2 rounded-lg text-sm">Copy Text</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="py-20 px-4">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl sm:text-4xl font-bold mb-4">
+                    Everything You Need to Create<br>
+                    <span class="text-gradient">Perfect Carousels</span>
+                </h2>
+                <p class="text-gray-400 max-w-xl mx-auto">
+                    Powerful features designed to make your social media content stand out
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Feature 1 -->
+                <div class="glass-light rounded-2xl p-6 hover:border-primary/40 transition-all group">
+                    <div class="w-12 h-12 gradient-bg rounded-xl flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+                        <i data-lucide="sparkles" class="w-6 h-6 text-white"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">AI Content Generation</h3>
+                    <p class="text-gray-400">Describe your topic and our AI will generate engaging carousel content automatically.</p>
+                </div>
+                
+                <!-- Feature 2 -->
+                <div class="glass-light rounded-2xl p-6 hover:border-primary/40 transition-all group">
+                    <div class="w-12 h-12 gradient-bg rounded-xl flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+                        <i data-lucide="layout-template" class="w-6 h-6 text-white"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">100+ Templates</h3>
+                    <p class="text-gray-400">Choose from professionally designed templates for every platform and purpose.</p>
+                </div>
+                
+                <!-- Feature 3 -->
+                <div class="glass-light rounded-2xl p-6 hover:border-primary/40 transition-all group">
+                    <div class="w-12 h-12 gradient-bg rounded-xl flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+                        <i data-lucide="palette" class="w-6 h-6 text-white"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">Custom Colors</h3>
+                    <p class="text-gray-400">Match your brand colors with our easy-to-use color customization tools.</p>
+                </div>
+                
+                <!-- Feature 4 -->
+                <div class="glass-light rounded-2xl p-6 hover:border-primary/40 transition-all group">
+                    <div class="w-12 h-12 gradient-bg rounded-xl flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+                        <i data-lucide="image" class="w-6 h-6 text-white"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">Smart Images</h3>
+                    <p class="text-gray-400">Auto-generated icons and images that match your carousel content perfectly.</p>
+                </div>
+                
+                <!-- Feature 5 -->
+                <div class="glass-light rounded-2xl p-6 hover:border-primary/40 transition-all group">
+                    <div class="w-12 h-12 gradient-bg rounded-xl flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+                        <i data-lucide="download" class="w-6 h-6 text-white"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">HD Export</h3>
+                    <p class="text-gray-400">Download your carousels in high resolution, optimized for each social platform.</p>
+                </div>
+                
+                <!-- Feature 6 -->
+                <div class="glass-light rounded-2xl p-6 hover:border-primary/40 transition-all group">
+                    <div class="w-12 h-12 gradient-bg rounded-xl flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+                        <i data-lucide="share-2" class="w-6 h-6 text-white"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">One-Click Share</h3>
+                    <p class="text-gray-400">Share directly to Instagram, LinkedIn, Twitter, Facebook, and more platforms.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- AdSense Ad Slot - Middle -->
+    <div class="max-w-7xl mx-auto px-4 my-16">
+        <div class="ad-placeholder rounded-xl h-64 flex items-center justify-center">
+            <span class="text-gray-500 text-sm">Advertisement Space</span>
+        </div>
+    </div>
+    
+    <!-- Supported Platforms -->
+    <section id="templates" class="py-20 px-4">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl sm:text-4xl font-bold mb-4">
+                    Support for All Major<br>
+                    <span class="text-gradient">Social Platforms</span>
+                </h2>
+                <p class="text-gray-400 max-w-xl mx-auto">
+                    Optimize your carousels for each platform's perfect dimensions
+                </p>
+            </div>
+            
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+                <!-- Instagram -->
+                <div class="glass-light rounded-2xl p-6 text-center hover:border-pink-500/40 transition-all group cursor-pointer">
+                    <div class="w-16 h-16 mx-auto mb-4 rounded-2xl bg-gradient-to-br from-purple-500 via-pink-500 to-orange-500 flex items-center justify-center group-hover:scale-110 transition-transform">
+                        <i data-lucide="instagram" class="w-8 h-8 text-white"></i>
+                    </div>
+                    <h3 class="font-semibold mb-1">Instagram</h3>
+                    <p class="text-sm text-gray-400">1080x1080px</p>
+                </div>
+                
+                <!-- LinkedIn -->
+                <div class="glass-light rounded-2xl p-6 text-center hover:border-blue-500/40 transition-all group cursor-pointer">
+                    <div class="w-16 h-16 mx-auto mb-4 rounded-2xl bg-blue-600 flex items-center justify-center group-hover:scale-110 transition-transform">
+                        <i data-lucide="linkedin" class="w-8 h-8 text-white"></i>
+                    </div>
+                    <h3 class="font-semibold mb-1">LinkedIn</h3>
+                    <p class="text-sm text-gray-400">1200x627px</p>
+                </div>
+                
+                <!-- Twitter/X -->
+                <div class="glass-light rounded-2xl p-6 text-center hover:border-gray-500/40 transition-all group cursor-pointer">
+                    <div class="w-16 h-16 mx-auto mb-4 rounded-2xl bg-gray-800 flex items-center justify-center group-hover:scale-110 transition-transform">
+                        <svg class="w-8 h-8 text-white" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+                        </svg>
+                    </div>
+                    <h3 class="font-semibold mb-1">Twitter/X</h3>
+                    <p class="text-sm text-gray-400">1200x675px</p>
+                </div>
+                
+                <!-- Facebook -->
+                <div class="glass-light rounded-2xl p-6 text-center hover:border-blue-400/40 transition-all group cursor-pointer">
+                    <div class="w-16 h-16 mx-auto mb-4 rounded-2xl bg-blue-500 flex items-center justify-center group-hover:scale-110 transition-transform">
+                        <i data-lucide="facebook" class="w-8 h-8 text-white"></i>
+                    </div>
+                    <h3 class="font-semibold mb-1">Facebook</h3>
+                    <p class="text-sm text-gray-400">1200x630px</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- FAQ Section -->
+    <section id="faq" class="py-20 px-4">
+        <div class="max-w-3xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl sm:text-4xl font-bold mb-4">
+                    Frequently Asked<br>
+                    <span class="text-gradient">Questions</span>
+                </h2>
+                <p class="text-gray-400">
+                    Everything you need to know about CarouselPro
+                </p>
+            </div>
+            
+            <div class="space-y-4">
+                <!-- FAQ Item 1 -->
+                <div class="accordion-item glass-light rounded-xl overflow-hidden">
+                    <button onclick="toggleAccordion(this)" class="w-full flex items-center justify-between p-6 text-left hover:bg-dark-700/50 transition-colors">
+                        <span class="font-semibold pr-4">What is a social media carousel?</span>
+                        <i data-lucide="chevron-down" class="w-5 h-5 accordion-icon flex-shrink-0"></i>
+                    </button>
+                    <div class="accordion-content">
+                        <div class="px-6 pb-6 text-gray-400">
+                            A social media carousel is a post that contains multiple slides or images that users can swipe through. Carousels perform exceptionally well on platforms like Instagram and LinkedIn, often generating higher engagement rates than single-image posts.
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- FAQ Item 2 -->
+                <div class="accordion-item glass-light rounded-xl overflow-hidden">
+                    <button onclick="toggleAccordion(this)" class="w-full flex items-center justify-between p-6 text-left hover:bg-dark-700/50 transition-colors">
+                        <span class="font-semibold pr-4">Is CarouselPro free to use?</span>
+                        <i data-lucide="chevron-down" class="w-5 h-5 accordion-icon flex-shrink-0"></i>
+                    </button>
+                    <div class="accordion-content">
+                        <div class="px-6 pb-6 text-gray-400">
+                            Yes! CarouselPro offers a generous free tier that includes access to all basic templates and features. You can create unlimited carousels for free. Premium templates and advanced features are available with our Pro plan.
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- FAQ Item 3 -->
+                <div class="accordion-item glass-light rounded-xl overflow-hidden">
+                    <button onclick="toggleAccordion(this)" class="w-full flex items-center justify-between p-6 text-left hover:bg-dark-700/50 transition-colors">
+                        <span class="font-semibold pr-4">What platforms are supported?</span>
+                        <i data-lucide="chevron-down" class="w-5 h-5 accordion-icon flex-shrink-0"></i>
+                    </button>
+                    <div class="accordion-content">
+                        <div class="px-6 pb-6 text-gray-400">
+                            We support Instagram, LinkedIn, Twitter/X, Facebook, TikTok, Pinterest, and YouTube Shorts. Each carousel is automatically sized and optimized for the platform you select.
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- FAQ Item 4 -->
+                <div class="accordion-item glass-light rounded-xl overflow-hidden">
+                    <button onclick="toggleAccordion(this)" class="w-full flex items-center justify-between p-6 text-left hover:bg-dark-700/50 transition-colors">
+                        <span class="font-semibold pr-4">Can I use the carousels commercially?</span>
+                        <i data-lucide="chevron-down" class="w-5 h-5 accordion-icon flex-shrink-0"></i>
+                    </button>
+                    <div class="accordion-content">
+                        <div class="px-6 pb-6 text-gray-400">
+                            Absolutely. All carousels you create with CarouselPro are yours to use for personal or commercial purposes. You have full rights to the content you generate.
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- FAQ Item 5 -->
+                <div class="accordion-item glass-light rounded-xl overflow-hidden">
+                    <button onclick="toggleAccordion(this)" class="w-full flex items-center justify-between p-6 text-left hover:bg-dark-700/50 transition-colors">
+                        <span class="font-semibold pr-4">How many slides can I add?</span>
+                        <i data-lucide="chevron-down" class="w-5 h-5 accordion-icon flex-shrink-0"></i>
+                    </button>
+                    <div class="accordion-content">
+                        <div class="px-6 pb-6 text-gray-400">
+                            You can add between 3 and 50 slides per carousel, depending on the platform. Instagram supports up to 10 slides, LinkedIn up to 10, and Twitter/X up to 4 images per tweet thread.
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- FAQ Item 6 -->
+                <div class="accordion-item glass-light rounded-xl overflow-hidden">
+                    <button onclick="toggleAccordion(this)" class="w-full flex items-center justify-between p-6 text-left hover:bg-dark-700/50 transition-colors">
+                        <span class="font-semibold pr-4">Do I need design experience?</span>
+                        <i data-lucide="chevron-down" class="w-5 h-5 accordion-icon flex-shrink-0"></i>
+                    </button>
+                    <div class="accordion-content">
+                        <div class="px-6 pb-6 text-gray-400">
+                            Not at all! CarouselPro is designed for everyone. Our AI-powered templates and intuitive editor make it easy to create professional-looking carousels without any design experience. Just pick a template, customize the content, and download.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- AdSense Ad Slot - Bottom -->
+    <div class="max-w-7xl mx-auto px-4 my-16">
+        <div class="ad-placeholder rounded-xl h-48 flex items-center justify-center">
+            <span class="text-gray-500 text-sm">Advertisement Space</span>
+        </div>
+    </div>
+    
+    <!-- CTA Section -->
+    <section class="py-20 px-4">
+        <div class="max-w-4xl mx-auto text-center">
+            <div class="glass rounded-3xl p-12 border border-primary/20">
+                <h2 class="text-3xl sm:text-4xl font-bold mb-4">
+                    Ready to Create Your First<br>
+                    <span class="text-gradient">Carousel?</span>
+                </h2>
+                <p class="text-gray-400 mb-8 max-w-lg mx-auto">
+                    Join thousands of creators, marketers, and businesses who trust CarouselPro for their social media content.
+                </p>
+                <a href="#generator" class="inline-flex items-center space-x-2 gradient-bg px-8 py-4 rounded-full font-semibold text-lg hover:opacity-90 transition-opacity">
+                    <i data-lucide="zap" class="w-5 h-5"></i>
+                    <span>Start Creating for Free</span>
+                </a>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Social Sharing Section -->
+    <section class="py-16 px-4">
+        <div class="max-w-4xl mx-auto text-center">
+            <h3 class="text-2xl font-bold mb-8">Share CarouselPro</h3>
+            <div class="flex items-center justify-center gap-4 flex-wrap">
+                <!-- Twitter Share -->
+                <a href="https://twitter.com/intent/tweet?text=Check%20out%20this%20amazing%20carousel%20generator!&url=https://carouselpro.example.com" target="_blank" rel="noopener noreferrer" class="glass-light p-4 rounded-xl hover:bg-dark-700 transition-colors group">
+                    <svg class="w-6 h-6 mx-auto group-hover:scale-110 transition-transform" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+                    </svg>
+                    <span class="text-sm mt-2 block">Twitter</span>
+                </a>
+                
+                <!-- Facebook Share -->
+                <a href="https://www.facebook.com/sharer/sharer.php?u=https://carouselpro.example.com" target="_blank" rel="noopener noreferrer" class="glass-light p-4 rounded-xl hover:bg-dark-700 transition-colors group">
+                    <i data-lucide="facebook" class="w-6 h-6 mx-auto group-hover:scale-110 transition-transform"></i>
+                    <span class="text-sm mt-2 block">Facebook</span>
+                </a>
+                
+                <!-- LinkedIn Share -->
+                <a href="https://www.linkedin.com/sharing/share-offsite/?url=https://carouselpro.example.com" target="_blank" rel="noopener noreferrer" class="glass-light p-4 rounded-xl hover:bg-dark-700 transition-colors group">
+                    <i data-lucide="linkedin" class="w-6 h-6 mx-auto group-hover:scale-110 transition-transform"></i>
+                    <span class="text-sm mt-2 block">LinkedIn</span>
+                </a>
+                
+                <!-- WhatsApp Share -->
+                <a href="https://wa.me/?text=Check%20out%20this%20carousel%20generator!%20https://carouselpro.example.com" target="_blank" rel="noopener noreferrer" class="glass-light p-4 rounded-xl hover:bg-dark-700 transition-colors group">
+                    <i data-lucide="message-circle" class="w-6 h-6 mx-auto group-hover:scale-110 transition-transform"></i>
+                    <span class="text-sm mt-2 block">WhatsApp</span>
+                </a>
+                
+                <!-- Copy Link -->
+                <button onclick="copyLink()" class="glass-light p-4 rounded-xl hover:bg-dark-700 transition-colors group">
+                    <i data-lucide="link" class="w-6 h-6 mx-auto group-hover:scale-110 transition-transform"></i>
+                    <span class="text-sm mt-2 block">Copy Link</span>
+                </button>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Footer -->
+    <footer class="border-t border-dark-700 py-12 px-4">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid md:grid-cols-4 gap-8 mb-8">
+                <!-- Brand -->
+                <div class="md:col-span-1">
+                    <div class="flex items-center space-x-2 mb-4">
+                        <div class="w-8 h-8 gradient-bg rounded-lg flex items-center justify-center">
+                            <i data-lucide="layout-grid" class="w-5 h-5 text-white"></i>
+                        </div>
+                        <span class="text-lg font-bold text-gradient">CarouselPro</span>
+                    </div>
+                    <p class="text-sm text-gray-400 mb-4">
+                        Create stunning social media carousels in seconds with AI-powered templates.
+                    </p>
+                    <div class="flex space-x-3">
+                        <a href="#" class="text-gray-400 hover:text-primary transition-colors">
+                            <i data-lucide="twitter" class="w-5 h-5"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-primary transition-colors">
+                            <i data-lucide="instagram" class="w-5 h-5"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-primary transition-colors">
+                            <i data-lucide="linkedin" class="w-5 h-5"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Product -->
+                <div>
+                    <h4 class="font-semibold mb-4">Product</h4>
+                    <ul class="space-y-2 text-sm text-gray-400">
+                        <li><a href="#features" class="hover:text-primary transition-colors">Features</a></li>
+                        <li><a href="#templates" class="hover:text-primary transition-colors">Templates</a></li>
+                        <li><a href="#" class="hover:text-primary transition-colors">Pricing</a></li>
+                        <li><a href="#" class="hover:text-primary transition-colors">API</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Resources -->
+                <div>
+                    <h4 class="font-semibold mb-4">Resources</h4>
+                    <ul class="space-y-2 text-sm text-gray-400">
+                        <li><a href="blog/index.html" class="hover:text-primary transition-colors">Blog</a></li>
+                        <li><a href="faq.html" class="hover:text-primary transition-colors">FAQ</a></li>
+                        <li><a href="contact.html" class="hover:text-primary transition-colors">Support</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Legal -->
+                <div>
+                    <h4 class="font-semibold mb-4">Legal</h4>
+                    <ul class="space-y-2 text-sm text-gray-400">
+                        <li><a href="privacy.html" class="hover:text-primary transition-colors">Privacy Policy</a></li>
+                        <li><a href="terms.html" class="hover:text-primary transition-colors">Terms of Service</a></li>
+                        <li><a href="#" class="hover:text-primary transition-colors">Cookie Policy</a></li>
+                        <li><a href="#" class="hover:text-primary transition-colors">GDPR</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-dark-700 pt-8 flex flex-col sm:flex-row items-center justify-between gap-4">
+                <p class="text-sm text-gray-400">
+                    &copy; 2025 CarouselPro. All rights reserved.
+                </p>
+                <div class="flex items-center space-x-4 text-sm text-gray-400">
+                    <span>Made with</span>
+                    <i data-lucide="heart" class="w-4 h-4 text-accent"></i>
+                    <span>for creators</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+    
+    <!-- Toast Notification -->
+    <div id="toast" class="fixed bottom-6 right-6 glass px-6 py-3 rounded-xl transform translate-y-20 opacity-0 transition-all duration-300 z-50">
+        <span id="toast-message">Link copied!</span>
+    </div>
+    
+    <script>
+        // Initialize Lucide Icons
+        lucide.createIcons();
+        
+        // Theme Toggle
+        function toggleTheme() {
+            const html = document.documentElement;
+            if (html.classList.contains('dark')) {
+                html.classList.remove('dark');
+                localStorage.theme = 'light';
+            } else {
+                html.classList.add('dark');
+                localStorage.theme = 'dark';
+            }
+            lucide.createIcons();
+        }
+        
+        // Check saved theme
+        if (localStorage.theme === 'light') {
+            document.documentElement.classList.remove('dark');
+        }
+        
+        // Mobile Menu Toggle
+        function toggleMobileMenu() {
+            const menu = document.getElementById('mobile-menu');
+            const icon = document.getElementById('menu-icon');
+            menu.classList.toggle('hidden');
+            
+            if (menu.classList.contains('hidden')) {
+                icon.setAttribute('data-lucide', 'menu');
+            } else {
+                icon.setAttribute('data-lucide', 'x');
+            }
+            lucide.createIcons();
+        }
+        
+        // Accordion Toggle
+        function toggleAccordion(button) {
+            const item = button.parentElement;
+            const content = button.nextElementSibling;
+            const isActive = item.classList.contains('active');
+            
+            // Close all
+            document.querySelectorAll('.accordion-item').forEach(el => {
+                el.classList.remove('active');
+                el.querySelector('.accordion-content').classList.remove('active');
+            });
+            
+            // Open clicked if it wasn't active
+            if (!isActive) {
+                item.classList.add('active');
+                content.classList.add('active');
+            }
+        }
+        
+        // Copy Link
+        function copyLink() {
+            const url = window.location.href;
+            navigator.clipboard.writeText(url).then(() => {
+                showToast('Link copied to clipboard!');
+            }).catch(() => {
+                showToast('Failed to copy link');
+            });
+        }
+        
+        // Show Toast
+        function showToast(message) {
+            const toast = document.getElementById('toast');
+            const toastMessage = document.getElementById('toast-message');
+            toastMessage.textContent = message;
+            toast.classList.remove('translate-y-20', 'opacity-0');
+            
+            setTimeout(() => {
+                toast.classList.add('translate-y-20', 'opacity-0');
+            }, 3000);
+        }
+        
+        // Smooth scroll for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                    // Close mobile menu if open
+                    const menu = document.getElementById('mobile-menu');
+                    if (!menu.classList.contains('hidden')) {
+                        toggleMobileMenu();
+                    }
+                }
+            });
+        });
+        
+        // Navbar scroll effect
+        let lastScroll = 0;
+        window.addEventListener('scroll', () => {
+            const nav = document.querySelector('nav');
+            const currentScroll = window.pageYOffset;
+            
+            if (currentScroll > 100) {
+                nav.classList.add('shadow-lg');
+            } else {
+                nav.classList.remove('shadow-lg');
+            }
+            
+            lastScroll = currentScroll;
+        });
+    </script>
+
+    <script>
+    var carouselSlides = [], currentSlide = 0, brandLogoData = null;
+    var ratios = { linkedin: '1 / 1', instagram: '4 / 5', twitter: '16 / 9', facebook: '1 / 1' };
+    function esc(s){ return String(s == null ? '' : s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;'); }
+    function hintCarousel(m){ var e=document.getElementById('genHint'); if(e){e.textContent=m;e.hidden=false;} }
+    function polishPoint(raw){
+      var s=String(raw||'').replace(/^\s*(?:[-*\u2022]|\d+[.)])\s*/,'').replace(/\s+/g,' ').trim().replace(/[.!?]+$/,'');
+      if(!s) return '';
+      return s.charAt(0).toUpperCase()+s.slice(1);
+    }
+    function extractPoints(raw, wanted){
+      var text=String(raw||'').trim(), out=[];
+      if(!text) return out;
+      var lines=text.split(/\r?\n/).map(polishPoint).filter(Boolean);
+      if(lines.length>1){ out=lines; }
+      else {
+        out=text.split(/(?<=[.!?])\s+/).map(polishPoint).filter(function(x){return x.length>8;});
+        if(!out.length) out=[polishPoint(text)];
+      }
+      return out.slice(0,wanted);
+    }
+    function generateCarousel(){
+      var raw=document.getElementById('carouselTopic').value.trim();
+      var platform=document.getElementById('platformSelect').value;
+      var style=document.getElementById('styleSelect').value;
+      var color=document.getElementById('brandColor').value || '#6366f1';
+      var brand=document.getElementById('brandName').value.trim() || 'Your Brand';
+      var wanted=parseInt(document.getElementById('slideCount').value,10) || 5;
+      var points=extractPoints(raw,wanted);
+      var empty=!raw, short=raw.length>0&&raw.length<60;
+      if(empty||short) points.push('Replace this with a specific takeaway from your topic');
+      carouselSlides=[];
+      carouselSlides.push({kind:'cover',title:empty?'Your Topic Here':(points[0]||polishPoint(raw.split(/\r?\n/)[0])),brand:brand,color:color,style:style,platform:platform,logo:brandLogoData});
+      var content=points.slice(empty?0:1, (empty?0:1)+wanted);
+      if(!content.length) content=['Add the first key point of your topic'];
+      content.forEach(function(point,i){ carouselSlides.push({kind:'point',title:point,index:i+1,total:content.length,brand:brand,color:color,style:style,platform:platform,logo:brandLogoData}); });
+      carouselSlides.push({kind:'cta',title:'Save this carousel and follow '+brand+' for more',brand:brand,color:color,style:style,platform:platform,logo:brandLogoData});
+      currentSlide=0; renderSlide(); renderThumbs();
+      hintCarousel(empty?'Generated a starter deck with placeholder points. Add your topic and regenerate.':short?'Short input detected: expanded into a starter deck. Replace placeholders with your own points.':'Generated '+carouselSlides.length+' slides for '+platform+'. Use the arrows or thumbnails to browse.');
+    }
+    function slideBackground(s){
+      if(s.style==='minimal') return '#ffffff';
+      if(s.style==='bold') return 'linear-gradient(135deg,'+s.color+' 0%,'+s.color+' 45%,#0f172a 45%,#0f172a 100%)';
+      if(s.style==='creative') return 'linear-gradient(135deg,'+s.color+',#ec4899,#f59e0b)';
+      return 'linear-gradient(135deg,#0f172a,'+s.color+')';
+    }
+    function renderSlide(){
+      var el=document.getElementById('slideCanvas');
+      if(!carouselSlides.length) return;
+      var s=carouselSlides[currentSlide];
+      var light=s.style==='minimal';
+      el.style.aspectRatio=ratios[s.platform]||'1 / 1';
+      el.style.background=slideBackground(s);
+      el.style.color=light?'#0f172a':'#ffffff';
+      var logo=s.logo?'<img src="'+s.logo+'" alt="Logo" style="max-height:38px;max-width:120px;object-fit:contain;margin-bottom:12px">':'';
+      var label=s.kind==='cover'?'COVER':s.kind==='cta'?'FINAL SLIDE':'KEY TAKEAWAY '+String(s.index).padStart(2,'0');
+      var size=s.platform==='twitter'?'clamp(1.1rem,4vw,2rem)':'clamp(1.4rem,5.5vw,2.6rem)';
+      el.innerHTML='<div style="width:100%">'+
+        '<div style="display:flex;align-items:center;gap:8px;margin-bottom:6%">'+(s.logo?'<img src="'+esc(s.logo)+'" alt="Logo" style="max-height:34px;max-width:110px;object-fit:contain">':'')+'<span style="font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;opacity:.85">'+esc(s.brand)+'</span></div>'+
+        '<div style="font-size:.75rem;letter-spacing:.18em;text-transform:uppercase;opacity:.8;margin-bottom:5%">'+label+'</div>'+
+        '<div style="font-size:'+size+';font-weight:800;line-height:1.2;word-break:break-word">'+esc(s.title)+'</div>'+
+        '<div style="margin-top:8%;height:4px;width:64px;background:'+(light?'#6366f1':'#ffffff')+';opacity:.7"></div>'+
+        '<div style="position:absolute;bottom:6%;left:0;right:0;font-size:.72rem;opacity:.75">'+esc(s.platform.toUpperCase())+' &middot; '+(currentSlide+1)+' / '+carouselSlides.length+'</div>'+
+        '</div>';
+      el.style.position='relative';
+      document.getElementById('slideCounter').textContent=(currentSlide+1)+' / '+carouselSlides.length;
+      document.querySelectorAll('#slideThumbs button').forEach(function(b,i){ b.style.outline=i===currentSlide?'3px solid #ec4899':'none'; });
+    }
+    function renderThumbs(){
+      var box=document.getElementById('slideThumbs'); box.innerHTML='';
+      carouselSlides.forEach(function(s,i){
+        var b=document.createElement('button'); b.type='button'; b.textContent=String(i+1);
+        b.className='flex-none w-9 h-9 rounded-lg text-xs bg-dark-700 hover:bg-primary';
+        b.onclick=function(){currentSlide=i;renderSlide();};
+        box.appendChild(b);
+      });
+    }
+    function nextSlide(){ if(!carouselSlides.length)return; currentSlide=(currentSlide+1)%carouselSlides.length; renderSlide(); }
+    function prevSlide(){ if(!carouselSlides.length)return; currentSlide=(currentSlide-1+carouselSlides.length)%carouselSlides.length; renderSlide(); }
+    function snapCurrent(){ return window.html2canvas ? html2canvas(document.getElementById('slideCanvas'),{backgroundColor:null,scale:2,useCORS:true}) : Promise.reject(new Error('no html2canvas')); }
+    function downloadSlidePNG(){
+      if(!carouselSlides.length){hintCarousel('Generate a carousel first.');return;}
+      snapCurrent().then(function(canvas){
+        var a=document.createElement('a'); a.href=canvas.toDataURL('image/png'); a.download='carousel-slide-'+(currentSlide+1)+'.png';
+        document.body.appendChild(a); a.click(); document.body.removeChild(a); hintCarousel('PNG downloaded.');
+      }).catch(function(){hintCarousel('PNG export unavailable. Check the export library connection.');});
+    }
+    function downloadCarouselPDF(){
+      if(!carouselSlides.length){hintCarousel('Generate a carousel first.');return;}
+      if(!window.jspdf){hintCarousel('PDF export unavailable. Check the export library connection.');return;}
+      var saved=currentSlide, pdf=new window.jspdf.jsPDF({orientation:'portrait',unit:'px',format:[1080,1350]});
+      var chain=Promise.resolve();
+      carouselSlides.forEach(function(s,i){
+        chain=chain.then(function(){currentSlide=i;renderSlide();return snapCurrent();}).then(function(canvas){
+          if(i) pdf.addPage([1080,1350],'portrait');
+          pdf.addImage(canvas.toDataURL('image/jpeg',0.92),'JPEG',0,0,1080,1350);
+        });
+      });
+      chain.then(function(){pdf.save('carousel.pdf');currentSlide=saved;renderSlide();hintCarousel('PDF downloaded with '+carouselSlides.length+' slides.');})
+           .catch(function(){currentSlide=saved;renderSlide();hintCarousel('PDF export failed.');});
+    }
+    function copyCarouselText(){
+      if(!carouselSlides.length){hintCarousel('Generate a carousel first.');return;}
+      var text=carouselSlides.map(function(s,i){return (i+1)+'. '+s.title;}).join('\n');
+      var done=function(){hintCarousel('Carousel text copied.');}, fail=function(){hintCarousel('Copy failed. Select the text manually.');};
+      if(navigator.clipboard&&window.isSecureContext)navigator.clipboard.writeText(text).then(done).catch(fail);
+      else {var a=document.createElement('textarea');a.value=text;document.body.appendChild(a);a.select();try{document.execCommand('copy')?done():fail();}catch(e){fail();}document.body.removeChild(a);}
+    }
+    document.addEventListener('keydown',function(e){ if(e.target.tagName==='TEXTAREA'||e.target.tagName==='INPUT')return; if(e.key==='ArrowRight')nextSlide(); if(e.key==='ArrowLeft')prevSlide(); });
+    document.getElementById('logoUpload').addEventListener('change',function(e){
+      var f=e.target.files&&e.target.files[0]; if(!f)return;
+      var r=new FileReader(); r.onload=function(){brandLogoData=r.result;hintCarousel('Logo added. Regenerate to apply it.');}; r.readAsDataURL(f);
+    });
+    </script>
+
+</body>
+</html>

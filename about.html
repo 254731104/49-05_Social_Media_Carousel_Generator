@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<script data-cp-theme>(function(){try{var t=localStorage.getItem('theme');if(t==='light')document.documentElement.classList.remove('dark');else document.documentElement.classList.add('dark');}catch(e){}})();</script>
+  <title>About Us — Social Media Carousel Generator | Our Mission</title>
+  <meta name="description" content="Learn about Social Media Carousel Generator — our mission to make professional carousel design accessible to everyone, regardless of design experience.">
+  <link rel="canonical" href="https://carousel-generator-tool.com/about.html">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: { extend: { colors: { primary: '#6366f1', secondary: '#ec4899' } } }
+    }
+  </script>
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+</head>
+<body class="bg-white dark:bg-gray-900 text-gray-900 dark:text-gray-100 min-h-screen">
+
+  <!-- Header -->
+  <header class="sticky top-0 z-50 bg-white/90 dark:bg-gray-900/90 backdrop-blur-md border-b border-gray-200 dark:border-gray-800">
+    <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex items-center justify-between">
+      <a href="/" class="text-xl font-bold bg-gradient-to-r from-primary to-secondary bg-clip-text text-transparent">Carousel Generator</a>
+      <div class="hidden md:flex items-center gap-6">
+        <a href="/" class="hover:text-primary transition">Home</a>
+        <a href="./faq.html" class="hover:text-primary transition">FAQ</a>
+        <a href="./blog/index.html" class="hover:text-primary transition">Blog</a>
+        <a href="./about.html" class="text-primary font-medium">About</a>
+        <a href="./contact.html" class="hover:text-primary transition">Contact</a>
+        <button id="darkToggle" class="p-2 rounded-lg hover:bg-gray-100 dark:hover:bg-gray-800 transition" aria-label="Toggle dark mode">
+          <i data-lucide="sun" class="w-5 h-5 hidden dark:block"></i>
+          <i data-lucide="moon" class="w-5 h-5 dark:hidden"></i>
+        </button>
+      </div>
+    <button onclick="toggleTheme()" aria-label="Toggle color theme" class="p-2 hover:bg-gray-200 dark:hover:bg-gray-700 rounded-lg"><i data-lucide="sun" class="w-5 h-5"></i></button>
+</nav>
+  </header>
+
+  <!-- Breadcrumb -->
+  <div class="bg-gray-50 dark:bg-gray-800 border-b border-gray-200 dark:border-gray-700">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 text-sm text-gray-500 dark:text-gray-400">
+      <a href="/" class="hover:text-primary">Home</a> <span class="mx-2">/</span> About Us
+    </div>
+  </div>
+
+  <!-- About Hero -->
+  <section class="py-16 sm:py-24 bg-gradient-to-br from-indigo-50 via-purple-50 to-pink-50 dark:from-gray-900 dark:via-gray-800 dark:to-gray-900">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <h1 class="text-4xl sm:text-5xl font-extrabold mb-6">
+        <span class="bg-gradient-to-r from-primary to-secondary bg-clip-text text-transparent">Our Mission</span>
+      </h1>
+      <p class="text-xl text-gray-600 dark:text-gray-300 leading-relaxed">
+        We believe everyone deserves to create beautiful social media content. No expensive design tools, no steep learning curves — just great results.
+      </p>
+    </div>
+  </section>
+
+  <!-- Story Section -->
+  <section class="py-16 bg-white dark:bg-gray-900">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="prose prose-lg dark:prose-invert mx-auto">
+        <h2 class="text-2xl font-bold mb-4">The Problem We Solved</h2>
+        <p class="text-gray-600 dark:text-gray-400 leading-relaxed mb-8">
+          Social media carousels consistently deliver the highest engagement rates across all major platforms. LinkedIn carousel posts get up to 5x more engagement than standard posts. Instagram carousels are prioritized by the algorithm. Yet, creating professional-looking carousels requires design skills, expensive software, or hours of trial and error in tools like Canva.
+        </p>
+        <p class="text-gray-600 dark:text-gray-400 leading-relaxed mb-8">
+          We founded Carousel Generator with a simple belief: the power of carousel marketing should be accessible to entrepreneurs, marketers, creators, and businesses of all sizes — not just those with design degrees or big budgets.
+        </p>
+
+        <h2 class="text-2xl font-bold mb-4">What We Built</h2>
+        <p class="text-gray-600 dark:text-gray-400 leading-relaxed mb-8">
+          Our tool combines intelligent content generation with beautifully crafted templates to create professional carousels in minutes. Whether you're building thought leadership content for LinkedIn, promotional carousels for Instagram, or thread-style content for Twitter/X, our generator adapts to your needs.
+        </p>
+
+        <h2 class="text-2xl font-bold mb-4">Our Values</h2>
+        <ul class="text-gray-600 dark:text-gray-400 space-y-3 mb-8">
+          <li class="flex items-start gap-3">
+            <i data-lucide="check" class="w-5 h-5 text-primary flex-shrink-0 mt-1"></i>
+            <span><strong>Accessibility:</strong> Professional design tools shouldn't have a paywall. Our core product remains free forever.</span>
+          </li>
+          <li class="flex items-start gap-3">
+            <i data-lucide="check" class="w-5 h-5 text-primary flex-shrink-0 mt-1"></i>
+            <span><strong>Simplicity:</strong> Complex software frustrates beginners. We obsess over making our interface intuitive and delightful.</span>
+          </li>
+          <li class="flex items-start gap-3">
+            <i data-lucide="check" class="w-5 h-5 text-primary flex-shrink-0 mt-1"></i>
+            <span><strong>Results-driven:</strong> Every feature we build is measured by whether it actually helps you create better carousels faster.</span>
+          </li>
+          <li class="flex items-start gap-3">
+            <i data-lucide="check" class="w-5 h-5 text-primary flex-shrink-0 mt-1"></i>
+            <span><strong>Community-first:</strong> Our blog, templates, and features are shaped by the feedback of our growing community of content creators.</span>
+          </li>
+        </ul>
+
+        <h2 class="text-2xl font-bold mb-4">Join Our Community</h2>
+        <p class="text-gray-600 dark:text-gray-400 leading-relaxed mb-8">
+          Thousands of creators, marketers, and business owners already use Carousel Generator to boost their social media presence. Whether you're a solopreneur, a startup founder, or a social media manager at an agency — you belong here.
+        </p>
+        <p class="text-gray-600 dark:text-gray-400 leading-relaxed">
+          Have questions or suggestions? Reach out at <a href="./contact.html" class="text-primary hover:text-secondary font-medium">our contact page</a>. We'd love to hear from you.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-900 text-gray-400 py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
+        <div>
+          <h4 class="text-white font-bold mb-4">Carousel Generator</h4>
+          <p class="text-sm">Create stunning social media carousels in minutes. Free, professional, and no design skills needed.</p>
+        </div>
+        <div>
+          <h4 class="text-white font-bold mb-4">Product</h4>
+          <ul class="space-y-2 text-sm"><li><a href="/" class="hover:text-white transition">Home</a></li><li><a href="./faq.html" class="hover:text-white transition">FAQ</a></li><li><a href="./blog/index.html" class="hover:text-white transition">Blog</a></li></ul>
+        </div>
+        <div>
+          <h4 class="text-white font-bold mb-4">Company</h4>
+          <ul class="space-y-2 text-sm"><li><a href="./about.html" class="hover:text-white transition">About Us</a></li><li><a href="./contact.html" class="hover:text-white transition">Contact</a></li><li><a href="./privacy.html" class="hover:text-white transition">Privacy Policy</a></li><li><a href="./terms.html" class="hover:text-white transition">Terms of Service</a></li></ul>
+        </div>
+        <div>
+          <h4 class="text-white font-bold mb-4">Resources</h4>
+          <ul class="space-y-2 text-sm"><li><a href="./blog/index.html" class="hover:text-white transition">Blog Articles</a></li></ul>
+        </div>
+      </div>
+      <div class="border-t border-gray-800 mt-8 pt-8 text-center text-sm">&copy; 2026 Social Media Carousel Generator. All rights reserved.</div>
+    </div>
+  </footer>
+
+  <script>
+    lucide.createIcons();
+    const dt = document.getElementById('darkToggle');
+    if (localStorage.getItem('theme') === 'dark' || (!localStorage.getItem('theme') && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+      document.documentElement.classList.add('dark');
+    }
+    dt.addEventListener('click', () => {
+      document.documentElement.classList.toggle('dark');
+      localStorage.setItem('theme', document.documentElement.classList.contains('dark') ? 'dark' : 'light');
+    });
+  </script>
+<script>function toggleTheme(){var r=document.documentElement;var d=!r.classList.contains("dark");r.classList.toggle("dark",d);try{localStorage.setItem("theme",d?"dark":"light");}catch(e){}if(window.lucide)lucide.createIcons();}</script>
+</body>
+</html>
